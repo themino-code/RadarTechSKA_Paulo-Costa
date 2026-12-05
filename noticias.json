@@ -1,5 +1,20 @@
 [
   {
+    "id": "76b7302eb5b616b0",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "O movimento RepRap e a democratização da impressão 3D",
+    "summary": "Um projeto de pesquisa desenvolvido antes da expiração das patentes originais de FDM deu início a uma revolução no setor de manufatura aditiva.",
+    "pitch": "Aproveite a evolução da manufatura aditiva para explorar novas fronteiras de desenvolvimento de produtos com o portfólio especializado da SKA.",
+    "techBenefits": "A democratização da tecnologia FDM ampliou o acesso à manufatura aditiva, permitindo prototipagem rápida e fabricação descentralizada de componentes.",
+    "source": "TCT Magazine",
+    "date": "05/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-5-the-reprap-movement-democratisation-of-3d-printing/"
+  },
+  {
     "id": "0806c89831b7c323",
     "categoryId": "design",
     "categoryLabel": "Design e Inovação",
@@ -133,6 +148,21 @@
     "source": "TCT Magazine",
     "date": "04/12/2026",
     "url": "https://www.tctmagazine.com/deep-dives-formnext-report-ai-economics-and-volume/"
+  },
+  {
+    "id": "b2fdd7ce48fa17c8",
+    "categoryId": "governanca",
+    "categoryLabel": "Governança da Informação",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "PLM",
+    "headline": "PTC adiciona plataforma de IA e novos produtos no evento NEXT Barcelona",
+    "summary": "A PTC anunciou atualizações e novas ferramentas abrangendo seu portfólio, incluindo Creo, Onshape, Windchill, Codebeamer, Servigistics e Arena, além de mais de 150 melhorias.",
+    "pitch": "Aproveite o momento de inovação e transformação digital no mercado de PLM e CAD para mostrar ao cliente como o portfólio da SKA traz tecnologias modernas de desenvolvimento de produtos e engenharia.",
+    "techBenefits": "A introdução de plataformas de inteligência artificial e centenas de melhorias em ferramentas de engenharia e gestão de ciclo de vida visa otimizar processos de projeto, colaboração e desenvolvimento de produtos.",
+    "source": "Engineering.com",
+    "date": "04/12/2026",
+    "url": "https://www.engineering.com/ptc-adds-ai-platform-new-products-at-next-barcelona/"
   },
   {
     "id": "b024f9ea95ec5d2a",
