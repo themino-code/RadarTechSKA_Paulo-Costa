@@ -1,5 +1,20 @@
 [
   {
+    "id": "a8579d55c452405c",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "A Expiração da Patente de FDM e a Explosão de Impressoras 3D Desktop",
+    "summary": "A expiração da patente de tecnologia FDM (Fused Deposition Modeling) impulsionou o surgimento de novas empresas de manufatura aditiva, como a MakerBot, gerando um frenesi de impressoras 3D desktop.",
+    "pitch": "Use este marco histórico para demonstrar aos clientes como a democratização e o avanço da manufatura aditiva transformaram o desenvolvimento de protótipos e peças finais, abrindo espaço para adotar tecnologias de ponta em seu próprio fluxo de produção com o suporte do portfólio SKA.",
+    "techBenefits": "A tecnologia FDM permite a fabricação rápida e de baixo custo de geometrias complexas e protótipos diretamente de arquivos digitais, acelerando o ciclo de desenvolvimento de produtos.",
+    "source": "TCT Magazine",
+    "date": "06/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-6-fdm-patent-expires-desktop-frenzy-follows/"
+  },
+  {
     "id": "76b7302eb5b616b0",
     "categoryId": "fabrica",
     "categoryLabel": "Fábrica Inteligente",
