@@ -1,5 +1,20 @@
 [
   {
+    "id": "997137f24d23f040",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "aerospace-defense",
+    "industryLabel": "Aerospace & Defense",
+    "tech": "Manufatura Aditiva",
+    "headline": "Os momentos decisivos da Manufatura Aditiva: A arma 'The Liberator' e o debate moral",
+    "summary": "A expansão da acessibilidade e da versatilidade da impressão 3D trouxe novos desafios e dilemas morais com a fabricação de aplicações controversas, como a arma de fogo 'The Liberator'.",
+    "pitch": "A evolução da manufatura aditiva traz novos desafios de rastreabilidade e controle de processos que exigem ferramentas integradas. A SKA possui soluções que ajudam empresas a gerenciar seus fluxos de fabricação de forma segura e dentro dos padrões da indústria.",
+    "techBenefits": "A tecnologia de manufatura aditiva demonstra alta flexibilidade de produção e capacidade de fabricação descentralizada, exigindo rigor no controle de qualidade e gestão do ciclo de vida dos produtos criados.",
+    "source": "TCT Magazine",
+    "date": "12/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-12-ams-moral-panic-the-liberator-gun/"
+  },
+  {
     "id": "e314c672222baa05",
     "categoryId": "governanca",
     "categoryLabel": "Governança da Informação",
@@ -118,6 +133,21 @@
     "source": "Engineering.com",
     "date": "11/12/2026",
     "url": "https://www.engineering.com/the-hard-part-of-cad-translation-starts-after-the-file-opens/"
+  },
+  {
+    "id": "ef20fea49eb36f03",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "O apoio histórico de Obama à impressão 3D no discurso sobre o Estado da União",
+    "summary": "O discurso do ex-presidente dos EUA destacou a importância da manufatura aditiva, impulsionando o surgimento do centro America Makes.",
+    "pitch": "Aproveite o reconhecimento governamental global da manufatura aditiva para justificar o investimento estratégico nessa tecnologia, mostrando aos clientes como a SKA pode acelerar a inovação e a produção local.",
+    "techBenefits": "A manufatura aditiva permite a fabricação de geometrias complexas diretamente de modelos digitais, reduzindo o desperdício de material e o tempo de ciclo no desenvolvimento de produtos.",
+    "source": "TCT Magazine",
+    "date": "11/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-11-obama-endorses-3d-printing-in-state-of-the-union-address/"
   },
   {
     "id": "ca92e5f77c53771d",
