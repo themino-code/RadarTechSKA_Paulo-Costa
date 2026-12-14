@@ -1,5 +1,20 @@
 [
   {
+    "id": "e76cd8c7d18a540a",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "high-tech",
+    "industryLabel": "High Tech",
+    "tech": "Manufatura Aditiva",
+    "headline": "O impacto e a evolucao das impressoras 3D desktop no mercado",
+    "summary": "Uma analise sobre o papel transformador das maquinas de impressora 3D de uso domestico e desktop ao longo dos anos.",
+    "pitch": "Aproveite a crescente cultura de fabricacao aditiva para explorar novas fronteiras em projetos inovadores com as solucoes de manufatura aditiva da SKA.",
+    "techBenefits": "A manufatura aditiva possibilita a criacao rapida de prototipos e pecas complexas diretamente a partir de modelos digitais, reduzindo o tempo de desenvolvimento.",
+    "source": "TCT Magazine",
+    "date": "13/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-13-a-3d-printer-in-every-home/"
+  },
+  {
     "id": "997137f24d23f040",
     "categoryId": "fabrica",
     "categoryLabel": "Fábrica Inteligente",
