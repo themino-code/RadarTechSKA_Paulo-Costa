@@ -1,5 +1,20 @@
 [
   {
+    "id": "b62fdfa404642fca",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "A Manufatura Aditiva como Solução Crítica para a Cadeia de Suprimentos na Crise da COVID-19",
+    "summary": "Durante a pandemia de COVID-19, a manufatura aditiva destacou-se como uma alternativa ágil e eficiente para resolver gargalos críticos na cadeia de suprimentos global.",
+    "pitch": "Utilize este caso para demonstrar ao cliente como a manufatura aditiva do portfolio SKA garante resiliência e agilidade na produção sob demanda, eliminando dependências de fornecedores externos em momentos de crise.",
+    "techBenefits": "A manufatura aditiva permite a produção descentralizada e rápida de peças complexas diretamente a partir de dados digitais, reduzindo drasticamente o tempo de resposta e os estoques físicos.",
+    "source": "TCT Magazine",
+    "date": "19/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-19-covid-19-and-the-magic-bullet-in-supply-chain/"
+  },
+  {
     "id": "c0be402994590ec4",
     "categoryId": "fabrica",
     "categoryLabel": "Fábrica Inteligente",
@@ -103,6 +118,51 @@
     "source": "Engineering.com",
     "date": "18/12/2026",
     "url": "https://www.engineering.com/arm-extends-mhs-for-robotics-and-industrial-automation/"
+  },
+  {
+    "id": "7306c8d718d28593",
+    "categoryId": "governanca",
+    "categoryLabel": "Governança da Informação",
+    "industryId": "business-service",
+    "industryLabel": "Business Service",
+    "tech": "PLM",
+    "headline": "Deloitte adquire a Thinktiv para expandir serviços de private equity",
+    "summary": "A aquisição adiciona capacidades de estratégia de produtos habilitada por IA e crescimento comercial para empresas de software e tecnologia.",
+    "pitch": "Utilize esta movimentação de mercado para discutir com seus clientes a importância de estratégias robustas de portfólio e inovação em produtos tecnológicos, temas conectados ao valor que as soluções de PLM da SKA entregam na gestão do ciclo de vida.",
+    "techBenefits": "Integração de inteligência em estratégia de produtos para otimizar o desenvolvimento e o crescimento comercial de tecnologias e softwares.",
+    "source": "Engineering.com",
+    "date": "18/12/2026",
+    "url": "https://www.engineering.com/deloitte-acquires-thinktiv-to-expand-private-equity-services/"
+  },
+  {
+    "id": "e6c8ad2bdd32897e",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "aerospace-defense",
+    "industryLabel": "Aerospace & Defense",
+    "tech": "Manufatura Aditiva",
+    "headline": "TCT Japan 2026 destaca inovação em manufatura aditiva com foco em drones e aplicações criativas",
+    "summary": "O evento TCT Japan 2026 apresentou um volume recorde de máquinas em funcionamento na feira, premiando projetos complexos e trazendo palestras principais sobre a tecnologia aplicada a drones.",
+    "pitch": "Aproveite o avanço da manufatura aditiva demonstrado em grandes feiras internacionais como a TCT Japan 2026 para modernizar o seu parque fabril com o portfolio de manufatura aditiva da SKA, aumentando a flexibilidade produtiva e a complexidade geométrica das suas peças.",
+    "techBenefits": "A manufatura aditiva permite a produção de geometrias complexas sob demanda, redução drástica de tempo de setup e fabricação direta de peças funcionais para setores exigentes como o de defesa e mobilidade.",
+    "source": "TCT Magazine",
+    "date": "18/12/2026",
+    "url": "https://www.tctmagazine.com/tct-japan-2026-the-dragon-and-the-drone/"
+  },
+  {
+    "id": "6d0b541a5507e88d",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "Saturne expande produção por fusão a laser em leito de pó com maior volume de construção",
+    "summary": "A empresa Saturne adotou um novo sistema Farsoon com altura de construção de 1,7 metro para apoiar o desenvolvimento, usinagem e inspeção de peças maiores.",
+    "pitch": "Aproveite esta novidade sobre o avanço da manufatura aditiva de grande escala para demonstrar ao seu cliente como o portfolio de Manufatura Aditiva da SKA pode ajudar a escalar a produção de peças complexas e volumosas com mais eficiência e precisão.",
+    "techBenefits": "A utilização de sistemas de fusão a laser em leito de pó com grande volume de construção permite a fabricação de componentes metálicos complexos de grande porte em etapa única, reduzindo a necessidade de montagens e união de partes.",
+    "source": "Engineering.com",
+    "date": "18/12/2026",
+    "url": "https://www.engineering.com/saturne-expands-lpbf-production-with-larger-build-volume/"
   },
   {
     "id": "0265ff17e67ba300",
