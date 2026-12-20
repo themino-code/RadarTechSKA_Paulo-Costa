@@ -1,5 +1,20 @@
 [
   {
+    "id": "f2342b4e1effea80",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "O boom (e colapso) das empresas de manufatura aditiva via SPAC",
+    "summary": "O artigo discute a onda recente de empresas de manufatura aditiva que abriram capital através de SPACs sem uma justificativa comercial sólida.",
+    "pitch": "Aproveite este momento de consolidação do mercado para discutir com seus clientes a importância de investir em tecnologias de manufatura aditiva maduras e com parceiros consolidados como a SKA, garantindo retornos reais de investimento na produção.",
+    "techBenefits": "A adoção da manufatura aditiva exige planejamento estratégico e investimento em tecnologias validadas para garantir eficiência produtiva e viabilidade econômica a longo prazo.",
+    "source": "TCT Magazine",
+    "date": "20/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-20-the-spac-boom-bust/"
+  },
+  {
     "id": "b62fdfa404642fca",
     "categoryId": "fabrica",
     "categoryLabel": "Fábrica Inteligente",
