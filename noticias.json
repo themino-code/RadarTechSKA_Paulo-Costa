@@ -1,5 +1,50 @@
 [
   {
+    "id": "a7d11a15bcd82d55",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "Manufatura Aditiva",
+    "headline": "Balanço financeiro e investimentos no setor de manufatura aditiva no Q3 de 2026",
+    "summary": "O artigo analisa os resultados financeiros do terceiro trimestre de 2026 de empresas públicas de manufatura aditiva e os planos de investimento da VulcanForms após captar 500 milhões de dólares.",
+    "pitch": "A expansão e os investimentos milionários no mercado de manufatura aditiva mostram que a tecnologia é essencial para a competitividade industrial futura. Com o portfolio de manufatura aditiva da SKA, sua empresa pode escalar a produção e garantir inovação rápida no desenvolvimento de novos produtos.",
+    "techBenefits": "A manufatura aditiva permite a fabricação de geometrias complexas diretamente de modelos digitais, reduzindo o desperdício de material e acelerando o ciclo de desenvolvimento de protótipos e peças finais.",
+    "source": "TCT Magazine",
+    "date": "24/12/2026",
+    "url": "https://www.tctmagazine.com/deep-dives-q3-2026-am-financials-business-deals-in-review/"
+  },
+  {
+    "id": "80ed8f30b2293aa0",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "aerospace-defense",
+    "industryLabel": "Aerospace & Defense",
+    "tech": "Manufatura Aditiva",
+    "headline": "Tecnologias de Manufatura Aditiva Encontram Espaço no Setor de Defesa",
+    "summary": "O uso de tecnologias de manufatura aditiva (AM) tem se consolidado como a última linha de defesa em aplicações estratégicas do setor de defesa.",
+    "pitch": "Mostre ao cliente como as soluções de manufatura aditiva da SKA trazem agilidade e confiabilidade na fabricação de peças críticas para o setor de defesa, garantindo autonomia na reposição de componentes.",
+    "techBenefits": "A manufatura aditiva permite a produção rápida de geometrias complexas sob demanda, reduzindo o tempo de entrega de peças de reposição críticas para operações de defesa.",
+    "source": "TCT Magazine",
+    "date": "24/12/2026",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-24-last-line-of-defence/"
+  },
+  {
+    "id": "ec69826fcd4917dc",
+    "categoryId": "governanca",
+    "categoryLabel": "Governança da Informação",
+    "industryId": "industrial-equipment",
+    "industryLabel": "Industrial Equipment",
+    "tech": "MES",
+    "headline": "2027 Será o Ano em que a Robótica Sai da Fase Piloto: Sua Cadeia de Suprimentos Está Pronta?",
+    "summary": "As empresas que redesenharem seus processos em torno das capacidades dos robôs vão se destacar conforme a robótica avança na indústria.",
+    "pitch": "Com a robótica industrial saindo da fase piloto, a SKA pode ajudar a sua empresa a integrar o planejamento de produção e o controle de processos, garantindo que sua cadeia de suprimentos e o chão de fábrica estejam preparados para essa transformação com soluções MES e APS.",
+    "techBenefits": "A integração avançada de sistemas de fabricação e planejamento permite otimizar fluxos de produção, aumentando a eficiência operacional e a flexibilidade no chão de fábrica.",
+    "source": "Engineering.com",
+    "date": "24/12/2026",
+    "url": "https://www.engineering.com/2027-is-the-year-robotics-leaves-the-pilot-phase-is-your-supply-chain-ready/"
+  },
+  {
     "id": "4878f198eb620b61",
     "categoryId": "fabrica",
     "categoryLabel": "Fábrica Inteligente",
@@ -103,6 +148,21 @@
     "source": "Engineering.com",
     "date": "23/12/2026",
     "url": "https://www.engineering.com/siemens-georgia-tech-launch-digital-engineering-credential/"
+  },
+  {
+    "id": "96b4a43243b4f0f0",
+    "categoryId": "fabrica",
+    "categoryLabel": "Fábrica Inteligente",
+    "industryId": "aerospace-defense",
+    "industryLabel": "Aerospace & Defense",
+    "tech": "Manufatura Aditiva",
+    "headline": "Um guia sobre normas de manufatura aditiva no setor aeroespacial",
+    "summary": "O artigo discute os caminhos e desafios para transacionar de protótipos para peças impressas em 3D qualificadas para voo no setor aeroespacial.",
+    "pitch": "Mostre ao seu cliente aeroespacial que a SKA possui o conhecimento e as tecnologias em manufatura aditiva para garantir conformidade com normas rigorosas e acelerar a homologação de peças para voo.",
+    "techBenefits": "Garante a rastreabilidade, repetibilidade e conformidade regulatória necessárias para a produção de componentes aeroespaciais críticos por manufatura aditiva.",
+    "source": "Engineering.com",
+    "date": "23/12/2026",
+    "url": "https://www.engineering.com/a-primer-on-additive-manufacturing-standards-in-aerospace/"
   },
   {
     "id": "2c9f0dce0515de91",
